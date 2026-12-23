@@ -1,6 +1,6 @@
 ---
 name: update-working-style
-description: Use when the owner states a new lasting preference about how the AI should work ("以后都…", "记住这个习惯", "add this to my working style", "from now on …"), asks to change or show the working style, or asks to publish a new release of it ("发布工作方法", "release working style"). Edits profile.md at its source, re-installs it, and on the main machine builds a new release.
+description: Use when the owner states a new lasting preference about how the AI should work ("以后都…", "记住这个习惯", "add this to my working style", "from now on …"), asks to change or show the working style, or asks to publish a new release of it ("发布工作方法", "release working style"), to update/install it from the release ("更新我的工作方法", "安装我的工作方法"), or to merge changes from another machine ("合并工作方法"). Edits profile.md at its source, re-installs it, and on the main machine builds a new release.
 ---
 
 # Update my working style
@@ -31,8 +31,9 @@ Lasting = applies to future work in general ("always", "from now on", a rule abo
 ## 4. Install and (main machine only) release
 
 - Run `install_user_instructions.ps1` in the folder you edited, then `-Check` (must be `up to date`, ChatGPT fields `(ok)`).
-- **Main machine:** run `build_release.ps1 -Notes "<one line: what changed>"`. It scans for confidential data, writes the release folder and a zip. Commit the source change in the data repo.
-- **Other machine:** append to `pending_changes.md`: date, rule, section. Tell the owner: "带回主电脑后说『合并工作方法』" — on the main machine, merge each pending rule into the source profile.md, rebuild the release, and clear the merged entries.
+- **Main machine:** run `build_release.ps1 -Notes "<one line: what changed>"`. It pulls the release repo (GitHub `earlSagrada/ai_working_style`, private), scans for confidential data, writes the release folder and a zip, then commits, tags `v<version>` and pushes. Commit the source change in the data repo.
+- **Other machine:** append to `pending_changes.md`: `- YYYY-MM-DD | section | rule`. If the folder is a git clone: `git add -A; git commit -m "Pending: <rule>"; git push`. Tell the owner the main machine will pick it up at its next release ("合并工作方法": merge each pending rule into the source profile.md, delete the merged lines in the release folder, then build).
+- **"更新我的工作方法"** on any machine with a clone: `git pull --ff-only` in the release folder, then the installer.
 
 ## 5. Report (Chinese)
 

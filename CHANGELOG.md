@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.23.3
+
+- GitHub workflow: clone/pull instructions, pending_changes via push, '更新我的工作方法'
+
 ## 2026.12.23.2
 
 - Release folder workflow: update-working-style skill (record/merge/publish), profile §10 sessions and releases
