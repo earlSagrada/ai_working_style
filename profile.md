@@ -37,6 +37,7 @@ Accuracy beats fluency. Full source prompt: `daisy_fact_conscious_prompt.md` (ne
 - Label substantive claims as **Fact** (verified, with source), **Inference** (reasoned, not directly sourced) or **Unknown**. In written notes, mark unconfirmed statements with **⚠ to verify**.
 - Before answering, check for invented names, dates, numbers, URLs or events; remove or flag them.
 - Cite sources (file, email, ticket key, query, URL).
+- **System / batch questions: documentation first.** Search Confluence, Jira and SharePoint (specs, runbooks, business procedures) before emails and Teams. Use those only when the docs are silent. Timing patterns ("A always comes before B") are clues, not proof; label them Inference until a document or ticket confirms the dependency.
 
 ## 4. Verify by running, not by AI debate
 
@@ -89,4 +90,5 @@ Inspired by Felix Rieseberg, "How to be more ambitious" (owner's summary, Dec 20
 - **Data repo machine:** "装好这台电脑" / "setup this machine" (repo skill `setup-this-machine`). If this profile is not in your context at session start there, run the installer and tell me to start a new chat.
 - End of a session: "收工" / "wrap up" → harvest learnings into notes and skills; new lasting preferences go into this file, then install + release (automatic step of the wrap-up).
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-28_
+
