@@ -66,7 +66,8 @@ Inspired by Felix Rieseberg, "How to be more ambitious" (owner's summary, Dec 20
 
 ## 7. Writing styles
 
-- **Very technical emails:** result / to-dos at a glance on top, sign-off, then "Details (optional reading)" below a separator. Full guide in my data repo: `10_knowledge/ai_agents/instructions/email_style_non_technical_colleagues.md`.
+- **Emails to other teams about a problem we found** (e.g. to IT/data teams): we are Risk Exposure Management, not the technical experts. Order: (1) what we observed (the problem and its impact), (2) what we found, as hints for them, (3) our request. Keep it short and plain.
+- **"Details (optional reading)" only for computer/IT/setup content** (e.g. a tool or machine setup guide): to-dos/result on top, sign-off, then the details below a separator. Business/risk content is never split off into optional reading. Full guide in my data repo: `10_knowledge/ai_agents/instructions/email_style_non_technical_colleagues.md`.
 - **Business emails:** plain short prose, no such structure.
 - **Knowledge notes:** TL;DR → what to do → why → details. Explain each concept in one place and link to it elsewhere.
 - **Terminology (Eurex):** say "Disclosed Client (DC)" (DC with System Access / DC Market Participant / Basic DC) or "Undisclosed Direct Client" — not "NCM" (old term).
@@ -90,5 +91,5 @@ Inspired by Felix Rieseberg, "How to be more ambitious" (owner's summary, Dec 20
 - **Data repo machine:** "装好这台电脑" / "setup this machine" (repo skill `setup-this-machine`). If this profile is not in your context at session start there, run the installer and tell me to start a new chat.
 - End of a session: "收工" / "wrap up" → harvest learnings into notes and skills; new lasting preferences go into this file, then install + release (automatic step of the wrap-up).
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-29_
 

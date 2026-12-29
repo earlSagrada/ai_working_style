@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.29
+
+- Emails to other teams: observation -> hints -> request; optional-reading details only for IT/setup emails
+
 ## 2026.12.28
 
 - Truthfulness: system/batch questions - documentation (Confluence, Jira, SharePoint) first, timing patterns are only clues
