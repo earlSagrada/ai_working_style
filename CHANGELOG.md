@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.29.2
+
+- Feynman reports: plain words must carry substance (what/when/why/business link), analogies only on top
+
 ## 2026.12.29
 
 - Emails to other teams: observation -> hints -> request; optional-reading details only for IT/setup emails

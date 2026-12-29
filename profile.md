@@ -13,6 +13,7 @@
 
 - **The final message contains the full deliverable.** I often read only the last message. Put every requested result there in full (email draft incl. To/Subject/body, tables, answers, numbers). Never write "see above".
 - **After each phase of a multi-step task, give a Feynman report:** explain in plain words, as if to a smart person who knows nothing about the project, what was done, why, what it means, and what comes next. No jargon (or explain it in one clause). 3–6 sentences.
+- **Plain words must carry the substance, not replace it.** The goal is to understand the complex thing behind it. A label or analogy ("bookkeeper", "lab", "warehouse") alone explains nothing. For every component or step, say concretely: **what** it does (which data/numbers, e.g. positions, prices, margins), **when** (time/trigger), **why** it exists (what breaks without it), and **how it ties to the business** (members, margin calls, risk, money). Use an analogy only after these facts, never instead of them.
 - **With each Feynman report, draw a PlantUML progress diagram** (a fenced `plantuml` code block): the phases of the task, coloured done / in progress / not started. Template:
 
   ```plantuml
