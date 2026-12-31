@@ -29,7 +29,9 @@ function AtTag([string]$rel) {
     ($out -join "`n")
 }
 
-$skip = @('VERSION', 'CHANGELOG.md', 'pending_changes.md')
+$skip = @('VERSION', 'CHANGELOG.md', 'pending_changes.md', '.gitignore')
+# Release name -> source name where they differ (see $files in build_release.ps1)
+$srcName = @{ 'README.md' = 'release_README.md' }
 $changed = git -C $here diff --name-only $tag HEAD
 $changed += git -C $here ls-files --others --exclude-standard
 $changed += git -C $here diff --name-only
@@ -39,7 +41,7 @@ $copied = 0; $conflicts = @()
 foreach ($rel in $changed) {
     $relWin = $rel -replace '/', '\'
     $rFile = Join-Path $here $relWin
-    $sFile = Join-Path $Source $relWin
+    $sFile = Join-Path $Source $(if ($srcName.ContainsKey($rel)) { $srcName[$rel] } else { $relWin })
     if (-not (Test-Path $rFile)) { Write-Host "DELETED in release (not applied, decide by hand): $rel"; continue }
     $release = Norm ([IO.File]::ReadAllText($rFile, $utf8))
     $src = if (Test-Path $sFile) { Norm ([IO.File]::ReadAllText($sFile, $utf8)) } else { $null }

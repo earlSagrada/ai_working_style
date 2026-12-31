@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.31
+
+- Merged working-style review from other machine (decisions, to-dos, unverified, one source is not a fact, dry run, STATUS.md, 8k budget); skills review-working-style, work-context, rime-ime; merge_pending.ps1 maps README and ships in release; build also releases unversioned commits from other machines
+
 ## 2026.12.29.2
 
 - Feynman reports: plain words must carry substance (what/when/why/business link), analogies only on top
