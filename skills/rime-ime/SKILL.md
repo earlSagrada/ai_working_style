@@ -29,6 +29,8 @@ Measured 2026-12-31 (first candidate exactly right), on the owner's own chat tex
 
 ## Re-test (every two weeks, or after any change / rime-ice update)
 
+Nobody needs to remember the date: `due_checks.py` (skill `review-working-style`, run at "收工" / "到期检查") reads `history.csv` below and reports when the re-test is due.
+
 `python scripts/rime_bench.py` → prints a table and writes `%LOCALAPPDATA%\rime_bench\report-<date>.md`, `history.csv`, `results-<date>.json`. These are **local only**: they contain the owner's own typed text.
 
 Report to the owner: top-1 % per set vs previous run; if a set dropped by more than 2 points, investigate (rime-ice update? config lost? run `setup_rime.ps1 -Check`). From the misses, propose new `work_terms` entries **only** with evidence (see rules). Do not change the live config without the owner's OK.

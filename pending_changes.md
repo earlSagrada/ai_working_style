@@ -1,5 +1,8 @@
 # Pending changes (from a machine without the main source)
 
-One line per rule: `- YYYY-MM-DD | section | rule`. Merge into the source profile.md on the main machine, then delete the line.
+One line per rule: `- YYYY-MM-DD | section | rule`. On the main machine run `merge_pending.ps1 -Source <source folder>` first (dry run, then `-Apply`): it copies new skills and files changed only here into the source and lists conflicts. Then check each line below is in the source and delete it.
 
-- 2026-12-31 | skills | New skill skills/rime-ime (Weasel/rime-ice setup, bi-weekly re-test, lessons learned): copy the folder into the source skills/ before the next release, or the release build drops it
+- 2026-12-31 | skills | New skill skills/rime-ime (Weasel/rime-ice setup, bi-weekly re-test, lessons learned): copied automatically by merge_pending.ps1
+- 2026-12-31 | all | Working-style review adopted by the owner (all 7 proposals): profile.md rewritten in this release clone (size-to-ask, goal/done-when/assumptions + 我替你做的决定, 你需要做的/下一步, 置信度 + 未验证, one source is not a fact, UI screenshot, guard for recurring problems, no unrequested steps, dry run for costs/bulk, STATUS.md per repo, 8,000-char budget + monthly review, memory only for facts not in the profile). If the source profile.md is unchanged since v2026.12.29.2, merge_pending.ps1 copies it as a whole; otherwise it reports a conflict to merge by hand
+- 2026-12-31 | skills | New skills review-working-style (habit_stats.py, due_checks.py) and work-context (work terminology, documentation-first research, email styles, Java/PySpark moved out of profile.md); update-working-style and rime-ime updated
+- 2026-12-31 | tools | New merge_pending.ps1; installer -Check prints the profile size against the 8,000-char budget; ChatGPT field 2 updated (re-paste in ChatGPT)

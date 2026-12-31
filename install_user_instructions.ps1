@@ -59,6 +59,8 @@ foreach ($t in $plan.Keys) {
 if (-not $Check) { Write-Host "Version $version : $changed file(s) written, $($plan.Count - $changed) already up to date." }
 
 if ($Check) {
+    $n = ([IO.File]::ReadAllText($source, $utf8)).Length
+    Write-Host ("profile.md: {0} chars {1}" -f $n, $(if ($n -le 8000) { '(within budget 8000)' } else { '(OVER BUDGET 8000: shorten or move rules to a skill)' }))
     if (Test-Path (Join-Path $here 'skills')) { Write-Host "Skills: $((Get-ChildItem (Join-Path $here 'skills') -Directory).Name -join ', ') (only problems listed above)" }
     $chat = [IO.File]::ReadAllText((Join-Path $here 'chatgpt_custom_instructions.md'), $utf8)
     foreach ($f in 'FIELD1', 'FIELD2') {
