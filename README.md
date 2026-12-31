@@ -17,7 +17,7 @@ My portable way of working with AI assistants: personal instructions + skills + 
 
 3. Start a **new chat**. Test: "用一句话说说你对我的工作习惯了解什么".
 
-What gets installed: `~/.copilot/copilot-instructions.md` (read at the start of every chat in every folder) and the personal skills in `~/.copilot/skills/` (`explain-changes`, `update-working-style`).
+What gets installed: `~/.copilot/copilot-instructions.md` (read at the start of every chat in every folder) and the personal skills in `~/.copilot/skills/` (`explain-changes`, `update-working-style`, `rime-ime`).
 
 **ChatGPT:** paste the two blocks from `chatgpt_custom_instructions.md` into Settings → Personalization → Custom instructions; for a ChatGPT Project paste the whole `profile.md`.
 
@@ -26,7 +26,7 @@ What gets installed: `~/.copilot/copilot-instructions.md` (read at the start of 
 | File | What |
 |---|---|
 | `profile.md` | The working style (language, answer shape, Feynman report + PlantUML, truthfulness, verify-by-running, ambition, permissions, writing, lazy automation, sessions) |
-| `skills/` | Personal skills: `explain-changes` ("解读提交"), `update-working-style` ("记住这个习惯", "发布工作方法") |
+| `skills/` | Personal skills: `explain-changes` ("解读提交"), `update-working-style` ("记住这个习惯", "发布工作方法"), `rime-ime` (小狼毫/雾凇 setup + bi-weekly re-test: "装输入法", "检查输入法") |
 | `chatgpt_custom_instructions.md` | Short version for ChatGPT (≤ 1,500 chars per field) |
 | `daisy_fact_conscious_prompt.md` | Original fact-conscious prompt |
 | `install_user_instructions.ps1` | Installer; `-Check` shows whether this machine is up to date |

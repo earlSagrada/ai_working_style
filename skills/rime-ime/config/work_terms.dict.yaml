@@ -1,0 +1,33 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# Personal work and tech terms, imported first by rime_ice.plus.dict.yaml so these weights win.
+# Rule: only add terms that tests showed missing or outranked by rare/nonsense words, or homophones
+# where the owner's own typing history clearly prefers one form (counts from session history, 2026-12-31).
+# Common-word competitors (视图/试图, 解密/揭秘, 主键/逐渐 ...) are left to Rime's self-learning.
+
+---
+name: work_terms
+version: "2026-12-31"
+sort: by_weight
+...
+
+# Own history: 分支 4 vs 分值 0; 收工 3 vs 手工 0; 连上 3 vs 脸上 0; 试试 4 vs 实施 2
+分支	fen zhi	150000
+收工	shou gong	300000
+连上	lian shang	600000
+试试	shi shi	550000
+公钥	gong yao	100000
+
+# Missing from rime_ice or outranked by rare words
+行权	xing quan	50000
+日终	ri zhong	50000
+数据血缘	shu ju xue yuan	20000
+逐日盯市	zhu ri ding shi	10000
+盯市	ding shi	50000
+重连	chong lian	20000
+后量子	hou liang zi	20000
+后量子密码	hou liang zi mi ma	5000
+基差	ji cha	12000
+# Kept below 淘宝 on purpose: available as 2nd candidate, learned once picked
+套保	tao bao	20000

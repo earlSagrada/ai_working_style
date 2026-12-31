@@ -1,0 +1,21 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# Upgrade-safe extension of rime_ice: rime_ice.dict.yaml is overwritten on rime-ice updates, this file is not.
+# The "rime_ice." prefix makes librime keep using the existing rime_ice user dictionary (learned history).
+# Keep import_tables in sync with rime_ice.dict.yaml if rime-ice adds new tables.
+# Used via translator/dictionary in rime_ice.custom.yaml and the double_pinyin*.custom.yaml patches.
+
+---
+name: rime_ice.plus
+version: "2026-12-31"
+import_tables:
+  - work_terms        # first: duplicate entries take the weight of the topmost table
+  - rime_ice          # body of rime_ice.dict.yaml (capital letters)
+  - cn_dicts/8105
+  - cn_dicts/41448
+  - cn_dicts/base
+  - cn_dicts/ext
+  - cn_dicts/tencent
+  - cn_dicts/others
+...
